@@ -88,10 +88,13 @@ def build_aggregations(df: pd.DataFrame) -> dict:
         .sort_values("revenue", ascending=False)
         .head(TOP_N_COUNTRIES)
     )
-    uk = sales[sales["country"] == "United Kingdom"].agg(
-        revenue=("revenue", "sum"), orders=("invoice", "nunique"), customers=("customer_id", "nunique")
-    )
-    uk_row = pd.DataFrame([{"country": "United Kingdom", "revenue": uk["revenue"], "orders": uk["orders"], "customers": uk["customers"]}])
+    uk_df = sales[sales["country"] == "United Kingdom"]
+    uk_row = pd.DataFrame([{
+        "country": "United Kingdom",
+        "revenue": round(float(uk_df["revenue"].sum()), 2),
+        "orders": int(uk_df["invoice"].nunique()),
+        "customers": int(uk_df["customer_id"].nunique()),
+    }])
     top_countries = pd.concat([uk_row, top_countries], ignore_index=True)
     top_countries["revenue"] = top_countries["revenue"].round(2)
 

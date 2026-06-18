@@ -1,0 +1,4457 @@
+{
+  "summary": {
+    "total_revenue": 20813918.43,
+    "total_orders": 45336,
+    "total_customers": 5881,
+    "avg_order_value": 459.1,
+    "total_products": 5299,
+    "return_rate_pct": 15.53,
+    "date_range": "2009-12 to 2011-12"
+  },
+  "monthly": [
+    {
+      "year_month": "2009-12",
+      "revenue": 825685.76,
+      "orders": 1929,
+      "items": 430106,
+      "return_revenue": 25838.65,
+      "return_orders": 401,
+      "return_rate": 17.21
+    },
+    {
+      "year_month": "2010-01",
+      "revenue": 652708.5,
+      "orders": 1333,
+      "items": 379243,
+      "return_revenue": 28675.61,
+      "return_orders": 300,
+      "return_rate": 18.37
+    },
+    {
+      "year_month": "2010-02",
+      "revenue": 553339.74,
+      "orders": 1729,
+      "items": 375354,
+      "return_revenue": 20248.31,
+      "return_orders": 240,
+      "return_rate": 12.19
+    },
+    {
+      "year_month": "2010-03",
+      "revenue": 833570.13,
+      "orders": 1960,
+      "items": 493864,
+      "return_revenue": 67721.37,
+      "return_orders": 407,
+      "return_rate": 17.19
+    },
+    {
+      "year_month": "2010-04",
+      "revenue": 627934.63,
+      "orders": 1588,
+      "items": 358454,
+      "return_revenue": 37354.2,
+      "return_orders": 304,
+      "return_rate": 16.07
+    },
+    {
+      "year_month": "2010-05",
+      "revenue": 659858.86,
+      "orders": 2011,
+      "items": 380709,
+      "return_revenue": 44536.03,
+      "return_orders": 407,
+      "return_rate": 16.83
+    },
+    {
+      "year_month": "2010-06",
+      "revenue": 752270.14,
+      "orders": 1859,
+      "items": 403747,
+      "return_revenue": 72483.53,
+      "return_orders": 357,
+      "return_rate": 16.11
+    },
+    {
+      "year_month": "2010-07",
+      "revenue": 606681.15,
+      "orders": 1673,
+      "items": 308386,
+      "return_revenue": 31444.79,
+      "return_orders": 344,
+      "return_rate": 17.06
+    },
+    {
+      "year_month": "2010-08",
+      "revenue": 697274.91,
+      "orders": 1604,
+      "items": 458505,
+      "return_revenue": 40498.57,
+      "return_orders": 273,
+      "return_rate": 14.54
+    },
+    {
+      "year_month": "2010-09",
+      "revenue": 924333.01,
+      "orders": 2004,
+      "items": 573582,
+      "return_revenue": 70682.58,
+      "return_orders": 371,
+      "return_rate": 15.62
+    },
+    {
+      "year_month": "2010-10",
+      "revenue": 1126558.04,
+      "orders": 2489,
+      "items": 613258,
+      "return_revenue": 81389.69,
+      "return_orders": 476,
+      "return_rate": 16.05
+    },
+    {
+      "year_month": "2010-11",
+      "revenue": 1470272.48,
+      "orders": 3093,
+      "items": 691574,
+      "return_revenue": 47617.84,
+      "return_orders": 576,
+      "return_rate": 15.7
+    },
+    {
+      "year_month": "2010-12",
+      "revenue": 1262598.79,
+      "orders": 1699,
+      "items": 536947,
+      "return_revenue": 136153.32,
+      "return_orders": 326,
+      "return_rate": 16.1
+    },
+    {
+      "year_month": "2011-01",
+      "revenue": 691364.56,
+      "orders": 1216,
+      "items": 388811,
+      "return_revenue": 131364.3,
+      "return_orders": 260,
+      "return_rate": 17.62
+    },
+    {
+      "year_month": "2011-02",
+      "revenue": 523631.89,
+      "orders": 1174,
+      "items": 280860,
+      "return_revenue": 25569.239999999998,
+      "return_orders": 219,
+      "return_rate": 15.72
+    },
+    {
+      "year_month": "2011-03",
+      "revenue": 717639.36,
+      "orders": 1665,
+      "items": 357267,
+      "return_revenue": 34372.28,
+      "return_orders": 318,
+      "return_rate": 16.04
+    },
+    {
+      "year_month": "2011-04",
+      "revenue": 537808.62,
+      "orders": 1504,
+      "items": 302743,
+      "return_revenue": 44601.5,
+      "return_orders": 240,
+      "return_rate": 13.76
+    },
+    {
+      "year_month": "2011-05",
+      "revenue": 770536.02,
+      "orders": 1848,
+      "items": 386259,
+      "return_revenue": 47202.51,
+      "return_orders": 314,
+      "return_rate": 14.52
+    },
+    {
+      "year_month": "2011-06",
+      "revenue": 761739.9,
+      "orders": 1683,
+      "items": 348985,
+      "return_revenue": 70616.77999999998,
+      "return_orders": 329,
+      "return_rate": 16.35
+    },
+    {
+      "year_month": "2011-07",
+      "revenue": 719221.19,
+      "orders": 1657,
+      "items": 397144,
+      "return_revenue": 37921.08,
+      "return_orders": 270,
+      "return_rate": 14.01
+    },
+    {
+      "year_month": "2011-08",
+      "revenue": 737014.26,
+      "orders": 1459,
+      "items": 418545,
+      "return_revenue": 54333.75,
+      "return_orders": 278,
+      "return_rate": 16.0
+    },
+    {
+      "year_month": "2011-09",
+      "revenue": 1058590.17,
+      "orders": 1994,
+      "items": 557246,
+      "return_revenue": 38902.55,
+      "return_orders": 333,
+      "return_rate": 14.31
+    },
+    {
+      "year_month": "2011-10",
+      "revenue": 1154979.3,
+      "orders": 2275,
+      "items": 595073,
+      "return_revenue": 84274.62999999999,
+      "return_orders": 362,
+      "return_rate": 13.73
+    },
+    {
+      "year_month": "2011-11",
+      "revenue": 1509496.33,
+      "orders": 3021,
+      "items": 752907,
+      "return_revenue": 47740.08,
+      "return_orders": 441,
+      "return_rate": 12.74
+    },
+    {
+      "year_month": "2011-12",
+      "revenue": 638810.68,
+      "orders": 869,
+      "items": 309915,
+      "return_revenue": 205124.66999999998,
+      "return_orders": 146,
+      "return_rate": 14.38
+    }
+  ],
+  "top_products": [
+    {
+      "stock_code": 22423,
+      "description": "REGENCY CAKESTAND 3 TIER",
+      "revenue": 344563.25,
+      "units_sold": 27594,
+      "orders": 3920
+    },
+    {
+      "stock_code": "M",
+      "description": "Manual",
+      "revenue": 340716.28,
+      "units_sold": 10057,
+      "orders": 790
+    },
+    {
+      "stock_code": "DOT",
+      "description": "DOTCOM POSTAGE",
+      "revenue": 322657.48,
+      "units_sold": 1441,
+      "orders": 1420
+    },
+    {
+      "stock_code": "85123A",
+      "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "revenue": 262931.16,
+      "units_sold": 96091,
+      "orders": 5361
+    },
+    {
+      "stock_code": 23843,
+      "description": "PAPER CRAFT , LITTLE BIRDIE",
+      "revenue": 168469.6,
+      "units_sold": 80995,
+      "orders": 1
+    },
+    {
+      "stock_code": 47566,
+      "description": "PARTY BUNTING",
+      "revenue": 149187.05,
+      "units_sold": 28395,
+      "orders": 2676
+    },
+    {
+      "stock_code": "85099B",
+      "description": "JUMBO BAG RED RETROSPOT",
+      "revenue": 148823.92,
+      "units_sold": 78866,
+      "orders": 3249
+    },
+    {
+      "stock_code": 84879,
+      "description": "ASSORTED COLOUR BIRD ORNAMENT",
+      "revenue": 132187.92,
+      "units_sold": 81817,
+      "orders": 2808
+    },
+    {
+      "stock_code": "POST",
+      "description": "POSTAGE",
+      "revenue": 127597.42,
+      "units_sold": 5461,
+      "orders": 1851
+    },
+    {
+      "stock_code": 22086,
+      "description": "PAPER CHAIN KIT 50'S CHRISTMAS ",
+      "revenue": 123141.54,
+      "units_sold": 36581,
+      "orders": 2018
+    }
+  ],
+  "top_countries": [
+    {
+      "country": "United Kingdom",
+      "revenue": 17712301.64,
+      "orders": 41793,
+      "customers": 5353
+    },
+    {
+      "country": "EIRE",
+      "revenue": 664431.78,
+      "orders": 626,
+      "customers": 5
+    },
+    {
+      "country": "Netherlands",
+      "revenue": 554232.34,
+      "orders": 229,
+      "customers": 22
+    },
+    {
+      "country": "Germany",
+      "revenue": 431262.46,
+      "orders": 789,
+      "customers": 107
+    },
+    {
+      "country": "France",
+      "revenue": 356944.6,
+      "orders": 622,
+      "customers": 95
+    },
+    {
+      "country": "Australia",
+      "revenue": 169968.11,
+      "orders": 95,
+      "customers": 15
+    },
+    {
+      "country": "Spain",
+      "revenue": 109178.53,
+      "orders": 154,
+      "customers": 41
+    },
+    {
+      "country": "Switzerland",
+      "revenue": 101011.29,
+      "orders": 93,
+      "customers": 22
+    },
+    {
+      "country": "Sweden",
+      "revenue": 91903.72,
+      "orders": 105,
+      "customers": 19
+    },
+    {
+      "country": "Denmark",
+      "revenue": 69862.19,
+      "orders": 43,
+      "customers": 12
+    },
+    {
+      "country": "Belgium",
+      "revenue": 65753.42,
+      "orders": 149,
+      "customers": 29
+    }
+  ],
+  "by_hour": [
+    {
+      "hour": 6,
+      "revenue": 4.25,
+      "orders": 1
+    },
+    {
+      "hour": 7,
+      "revenue": 76232.57,
+      "orders": 77
+    },
+    {
+      "hour": 8,
+      "revenue": 532450.68,
+      "orders": 1003
+    },
+    {
+      "hour": 9,
+      "revenue": 1802195.01,
+      "orders": 3044
+    },
+    {
+      "hour": 10,
+      "revenue": 2629271.8,
+      "orders": 5183
+    },
+    {
+      "hour": 11,
+      "revenue": 2540489.66,
+      "orders": 5517
+    },
+    {
+      "hour": 12,
+      "revenue": 2871299.48,
+      "orders": 7056
+    },
+    {
+      "hour": 13,
+      "revenue": 2548975.89,
+      "orders": 6186
+    },
+    {
+      "hour": 14,
+      "revenue": 2363471.35,
+      "orders": 5656
+    },
+    {
+      "hour": 15,
+      "revenue": 2478204.48,
+      "orders": 5353
+    },
+    {
+      "hour": 16,
+      "revenue": 1641125.32,
+      "orders": 3347
+    },
+    {
+      "hour": 17,
+      "revenue": 879212.12,
+      "orders": 1937
+    },
+    {
+      "hour": 18,
+      "revenue": 282138.99,
+      "orders": 571
+    },
+    {
+      "hour": 19,
+      "revenue": 128991.01,
+      "orders": 353
+    },
+    {
+      "hour": 20,
+      "revenue": 39855.8,
+      "orders": 53
+    }
+  ],
+  "rfm": [
+    {
+      "customer_id": "16244.0",
+      "recency": 211,
+      "frequency": 2,
+      "monetary": 2579.38,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16793.0",
+      "recency": 56,
+      "frequency": 1,
+      "monetary": 243.84,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16909.0",
+      "recency": 71,
+      "frequency": 1,
+      "monetary": 379.14,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17892.0",
+      "recency": 55,
+      "frequency": 3,
+      "monetary": 244.1,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13933.0",
+      "recency": 108,
+      "frequency": 2,
+      "monetary": 608.79,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14929.0",
+      "recency": 31,
+      "frequency": 2,
+      "monetary": 836.69,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "18037.0",
+      "recency": 153,
+      "frequency": 15,
+      "monetary": 167.42,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15724.0",
+      "recency": 200,
+      "frequency": 3,
+      "monetary": 310.85,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16855.0",
+      "recency": 23,
+      "frequency": 2,
+      "monetary": 328.4,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14170.0",
+      "recency": 374,
+      "frequency": 3,
+      "monetary": 597.33,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15963.0",
+      "recency": 19,
+      "frequency": 2,
+      "monetary": 470.76,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17465.0",
+      "recency": 425,
+      "frequency": 7,
+      "monetary": 2542.79,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14454.0",
+      "recency": 375,
+      "frequency": 5,
+      "monetary": 977.3,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "18047.0",
+      "recency": 380,
+      "frequency": 2,
+      "monetary": 342.69,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13948.0",
+      "recency": 360,
+      "frequency": 4,
+      "monetary": 548.76,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17737.0",
+      "recency": 8,
+      "frequency": 2,
+      "monetary": 168.24,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14324.0",
+      "recency": 409,
+      "frequency": 2,
+      "monetary": 701.61,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16468.0",
+      "recency": 73,
+      "frequency": 3,
+      "monetary": 787.52,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17789.0",
+      "recency": 280,
+      "frequency": 2,
+      "monetary": 397.15,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17853.0",
+      "recency": 406,
+      "frequency": 3,
+      "monetary": 1608.19,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17911.0",
+      "recency": 8,
+      "frequency": 1,
+      "monetary": 366.23,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13486.0",
+      "recency": 77,
+      "frequency": 3,
+      "monetary": 1122.41,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15949.0",
+      "recency": 16,
+      "frequency": 2,
+      "monetary": 364.72,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15717.0",
+      "recency": 233,
+      "frequency": 5,
+      "monetary": 607.0,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15598.0",
+      "recency": 52,
+      "frequency": 2,
+      "monetary": 548.02,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13885.0",
+      "recency": 188,
+      "frequency": 2,
+      "monetary": 506.8,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17510.0",
+      "recency": 24,
+      "frequency": 2,
+      "monetary": 514.56,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13918.0",
+      "recency": 49,
+      "frequency": 2,
+      "monetary": 1212.84,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16776.0",
+      "recency": 59,
+      "frequency": 2,
+      "monetary": 619.85,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16505.0",
+      "recency": 31,
+      "frequency": 1,
+      "monetary": 777.6,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "12945.0",
+      "recency": 287,
+      "frequency": 2,
+      "monetary": 900.11,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17928.0",
+      "recency": 44,
+      "frequency": 3,
+      "monetary": 341.24,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17912.0",
+      "recency": 309,
+      "frequency": 6,
+      "monetary": 375.5,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15725.0",
+      "recency": 14,
+      "frequency": 1,
+      "monetary": 415.25,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17639.0",
+      "recency": 275,
+      "frequency": 6,
+      "monetary": 615.17,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16998.0",
+      "recency": 149,
+      "frequency": 5,
+      "monetary": 402.0,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14179.0",
+      "recency": 40,
+      "frequency": 2,
+      "monetary": 719.78,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16329.0",
+      "recency": 427,
+      "frequency": 4,
+      "monetary": 1703.07,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "12479.0",
+      "recency": 10,
+      "frequency": 1,
+      "monetary": 527.2,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13068.0",
+      "recency": 9,
+      "frequency": 2,
+      "monetary": 344.0,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15881.0",
+      "recency": 311,
+      "frequency": 5,
+      "monetary": 501.39,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16307.0",
+      "recency": 428,
+      "frequency": 3,
+      "monetary": 1194.92,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "12585.0",
+      "recency": 233,
+      "frequency": 2,
+      "monetary": 2040.1,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13108.0",
+      "recency": 372,
+      "frequency": 2,
+      "monetary": 1098.52,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16004.0",
+      "recency": 474,
+      "frequency": 5,
+      "monetary": 2146.39,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "12573.0",
+      "recency": 226,
+      "frequency": 5,
+      "monetary": 717.41,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13710.0",
+      "recency": 31,
+      "frequency": 3,
+      "monetary": 509.52,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16975.0",
+      "recency": 422,
+      "frequency": 3,
+      "monetary": 926.12,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "12870.0",
+      "recency": 374,
+      "frequency": 3,
+      "monetary": 1676.95,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16913.0",
+      "recency": 289,
+      "frequency": 3,
+      "monetary": 423.91,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14065.0",
+      "recency": 388,
+      "frequency": 3,
+      "monetary": 891.02,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17525.0",
+      "recency": 359,
+      "frequency": 3,
+      "monetary": 1161.9,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "12932.0",
+      "recency": 538,
+      "frequency": 8,
+      "monetary": 1698.56,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "18216.0",
+      "recency": 30,
+      "frequency": 1,
+      "monetary": 481.75,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15361.0",
+      "recency": 361,
+      "frequency": 4,
+      "monetary": 689.07,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17143.0",
+      "recency": 416,
+      "frequency": 2,
+      "monetary": 924.11,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17785.0",
+      "recency": 52,
+      "frequency": 3,
+      "monetary": 403.38,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16158.0",
+      "recency": 521,
+      "frequency": 9,
+      "monetary": 628.32,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13996.0",
+      "recency": 385,
+      "frequency": 2,
+      "monetary": 895.76,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13672.0",
+      "recency": 300,
+      "frequency": 3,
+      "monetary": 419.92,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14068.0",
+      "recency": 319,
+      "frequency": 4,
+      "monetary": 1528.37,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17256.0",
+      "recency": 106,
+      "frequency": 5,
+      "monetary": 498.93,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14932.0",
+      "recency": 365,
+      "frequency": 2,
+      "monetary": 1029.66,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13304.0",
+      "recency": 350,
+      "frequency": 4,
+      "monetary": 1217.99,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13641.0",
+      "recency": 640,
+      "frequency": 5,
+      "monetary": 1016.47,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17635.0",
+      "recency": 423,
+      "frequency": 3,
+      "monetary": 1265.58,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "12818.0",
+      "recency": 261,
+      "frequency": 1,
+      "monetary": 1542.08,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "18039.0",
+      "recency": 373,
+      "frequency": 4,
+      "monetary": 579.17,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "12785.0",
+      "recency": 363,
+      "frequency": 3,
+      "monetary": 1100.4,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13361.0",
+      "recency": 471,
+      "frequency": 2,
+      "monetary": 1450.5,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17462.0",
+      "recency": 59,
+      "frequency": 2,
+      "monetary": 675.69,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14497.0",
+      "recency": 308,
+      "frequency": 2,
+      "monetary": 697.06,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17499.0",
+      "recency": 289,
+      "frequency": 2,
+      "monetary": 1341.39,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13696.0",
+      "recency": 421,
+      "frequency": 3,
+      "monetary": 2020.4,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17952.0",
+      "recency": 377,
+      "frequency": 4,
+      "monetary": 819.61,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "12639.0",
+      "recency": 238,
+      "frequency": 3,
+      "monetary": 1312.37,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16504.0",
+      "recency": 24,
+      "frequency": 1,
+      "monetary": 484.38,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "12580.0",
+      "recency": 246,
+      "frequency": 2,
+      "monetary": 1052.9,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14549.0",
+      "recency": 310,
+      "frequency": 4,
+      "monetary": 916.55,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16129.0",
+      "recency": 406,
+      "frequency": 3,
+      "monetary": 1396.05,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13657.0",
+      "recency": 10,
+      "frequency": 2,
+      "monetary": 382.14,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17564.0",
+      "recency": 23,
+      "frequency": 3,
+      "monetary": 454.01,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "12582.0",
+      "recency": 238,
+      "frequency": 4,
+      "monetary": 1980.4,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15763.0",
+      "recency": 31,
+      "frequency": 2,
+      "monetary": 1086.92,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13328.0",
+      "recency": 315,
+      "frequency": 1,
+      "monetary": 1308.48,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16112.0",
+      "recency": 142,
+      "frequency": 4,
+      "monetary": 195.74,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17393.0",
+      "recency": 410,
+      "frequency": 2,
+      "monetary": 381.15,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16689.0",
+      "recency": 75,
+      "frequency": 2,
+      "monetary": 422.6,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17132.0",
+      "recency": 451,
+      "frequency": 2,
+      "monetary": 1272.8,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17363.0",
+      "recency": 394,
+      "frequency": 3,
+      "monetary": 940.86,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14171.0",
+      "recency": 97,
+      "frequency": 2,
+      "monetary": 498.79,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16428.0",
+      "recency": 413,
+      "frequency": 3,
+      "monetary": 660.28,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16322.0",
+      "recency": 0,
+      "frequency": 2,
+      "monetary": 326.75,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16311.0",
+      "recency": 17,
+      "frequency": 2,
+      "monetary": 616.26,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "12923.0",
+      "recency": 63,
+      "frequency": 3,
+      "monetary": 789.87,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "12710.0",
+      "recency": 96,
+      "frequency": 3,
+      "monetary": 1149.02,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13122.0",
+      "recency": 93,
+      "frequency": 2,
+      "monetary": 922.39,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "12829.0",
+      "recency": 336,
+      "frequency": 3,
+      "monetary": 385.3,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15877.0",
+      "recency": 1,
+      "frequency": 2,
+      "monetary": 493.28,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16199.0",
+      "recency": 391,
+      "frequency": 7,
+      "monetary": 942.75,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16679.0",
+      "recency": 365,
+      "frequency": 3,
+      "monetary": 793.06,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "12811.0",
+      "recency": 260,
+      "frequency": 5,
+      "monetary": 1033.9,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15653.0",
+      "recency": 92,
+      "frequency": 2,
+      "monetary": 877.44,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14050.0",
+      "recency": 31,
+      "frequency": 2,
+      "monetary": 746.36,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14779.0",
+      "recency": 280,
+      "frequency": 3,
+      "monetary": 386.15,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14831.0",
+      "recency": 679,
+      "frequency": 3,
+      "monetary": 1676.57,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13744.0",
+      "recency": 94,
+      "frequency": 2,
+      "monetary": 1156.36,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15254.0",
+      "recency": 126,
+      "frequency": 3,
+      "monetary": 1088.35,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14962.0",
+      "recency": 270,
+      "frequency": 4,
+      "monetary": 366.91,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15619.0",
+      "recency": 10,
+      "frequency": 1,
+      "monetary": 336.4,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16275.0",
+      "recency": 196,
+      "frequency": 3,
+      "monetary": 2151.11,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13016.0",
+      "recency": 72,
+      "frequency": 3,
+      "monetary": 789.89,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17825.0",
+      "recency": 598,
+      "frequency": 4,
+      "monetary": 731.96,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17995.0",
+      "recency": 281,
+      "frequency": 3,
+      "monetary": 495.48,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15424.0",
+      "recency": 253,
+      "frequency": 3,
+      "monetary": 597.78,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "12822.0",
+      "recency": 70,
+      "frequency": 2,
+      "monetary": 948.88,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15347.0",
+      "recency": 365,
+      "frequency": 4,
+      "monetary": 1363.6,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15244.0",
+      "recency": 64,
+      "frequency": 3,
+      "monetary": 912.08,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15524.0",
+      "recency": 24,
+      "frequency": 2,
+      "monetary": 591.4,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "15886.0",
+      "recency": 59,
+      "frequency": 4,
+      "monetary": 1052.87,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "17413.0",
+      "recency": 404,
+      "frequency": 2,
+      "monetary": 560.14,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "18146.0",
+      "recency": 140,
+      "frequency": 2,
+      "monetary": 160.35,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "16780.0",
+      "recency": 99,
+      "frequency": 3,
+      "monetary": 605.55,
+      "rfm_score": 8,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14815.0",
+      "recency": 36,
+      "frequency": 2,
+      "monetary": 778.5,
+      "rfm_score": 9,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "13287.0",
+      "recency": 602,
+      "frequency": 3,
+      "monetary": 781.59,
+      "rfm_score": 7,
+      "segment": "At Risk"
+    },
+    {
+      "customer_id": "14530.0",
+      "recency": 25,
+      "frequency": 16,
+      "monetary": 6197.4,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15351.0",
+      "recency": 11,
+      "frequency": 10,
+      "monetary": 3738.29,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17115.0",
+      "recency": 7,
+      "frequency": 7,
+      "monetary": 2761.49,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14543.0",
+      "recency": 28,
+      "frequency": 39,
+      "monetary": 14906.77,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14895.0",
+      "recency": 7,
+      "frequency": 38,
+      "monetary": 25119.54,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16556.0",
+      "recency": 66,
+      "frequency": 17,
+      "monetary": 8012.58,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15861.0",
+      "recency": 11,
+      "frequency": 12,
+      "monetary": 4401.79,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14676.0",
+      "recency": 30,
+      "frequency": 12,
+      "monetary": 8356.79,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16710.0",
+      "recency": 18,
+      "frequency": 22,
+      "monetary": 6349.09,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15984.0",
+      "recency": 2,
+      "frequency": 30,
+      "monetary": 8759.32,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13203.0",
+      "recency": 9,
+      "frequency": 10,
+      "monetary": 2648.25,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "12510.0",
+      "recency": 142,
+      "frequency": 9,
+      "monetary": 5178.02,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13555.0",
+      "recency": 73,
+      "frequency": 13,
+      "monetary": 8999.19,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13094.0",
+      "recency": 20,
+      "frequency": 13,
+      "monetary": 2433.12,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15716.0",
+      "recency": 145,
+      "frequency": 11,
+      "monetary": 3056.81,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "18171.0",
+      "recency": 58,
+      "frequency": 9,
+      "monetary": 2437.31,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17321.0",
+      "recency": 7,
+      "frequency": 6,
+      "monetary": 1741.18,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17841.0",
+      "recency": 1,
+      "frequency": 211,
+      "monetary": 70884.07,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15038.0",
+      "recency": 58,
+      "frequency": 9,
+      "monetary": 1309.86,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13510.0",
+      "recency": 0,
+      "frequency": 11,
+      "monetary": 4558.29,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14659.0",
+      "recency": 8,
+      "frequency": 9,
+      "monetary": 2529.93,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14419.0",
+      "recency": 10,
+      "frequency": 7,
+      "monetary": 1260.91,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13831.0",
+      "recency": 15,
+      "frequency": 18,
+      "monetary": 7023.58,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16818.0",
+      "recency": 10,
+      "frequency": 11,
+      "monetary": 3349.57,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "18073.0",
+      "recency": 113,
+      "frequency": 12,
+      "monetary": 3877.52,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17930.0",
+      "recency": 35,
+      "frequency": 13,
+      "monetary": 4275.22,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14680.0",
+      "recency": 24,
+      "frequency": 58,
+      "monetary": 57412.77,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14639.0",
+      "recency": 51,
+      "frequency": 9,
+      "monetary": 4978.96,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13969.0",
+      "recency": 6,
+      "frequency": 35,
+      "monetary": 13365.87,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17463.0",
+      "recency": 15,
+      "frequency": 7,
+      "monetary": 2557.91,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17802.0",
+      "recency": 81,
+      "frequency": 10,
+      "monetary": 5053.12,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16923.0",
+      "recency": 11,
+      "frequency": 32,
+      "monetary": 13378.36,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16907.0",
+      "recency": 28,
+      "frequency": 9,
+      "monetary": 1707.9,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13552.0",
+      "recency": 65,
+      "frequency": 22,
+      "monetary": 6978.92,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17019.0",
+      "recency": 10,
+      "frequency": 11,
+      "monetary": 4012.2,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17147.0",
+      "recency": 22,
+      "frequency": 9,
+      "monetary": 3199.95,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "18272.0",
+      "recency": 2,
+      "frequency": 9,
+      "monetary": 4385.98,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16308.0",
+      "recency": 37,
+      "frequency": 7,
+      "monetary": 5120.0,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17396.0",
+      "recency": 38,
+      "frequency": 14,
+      "monetary": 8807.1,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13869.0",
+      "recency": 122,
+      "frequency": 10,
+      "monetary": 8111.57,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13488.0",
+      "recency": 16,
+      "frequency": 23,
+      "monetary": 15587.88,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15214.0",
+      "recency": 1,
+      "frequency": 8,
+      "monetary": 1661.44,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14546.0",
+      "recency": 4,
+      "frequency": 11,
+      "monetary": 5197.9,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13755.0",
+      "recency": 3,
+      "frequency": 9,
+      "monetary": 2161.35,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13631.0",
+      "recency": 99,
+      "frequency": 11,
+      "monetary": 3070.42,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "18036.0",
+      "recency": 31,
+      "frequency": 11,
+      "monetary": 1563.64,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14696.0",
+      "recency": 3,
+      "frequency": 8,
+      "monetary": 2767.9,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13139.0",
+      "recency": 15,
+      "frequency": 8,
+      "monetary": 8202.98,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15311.0",
+      "recency": 0,
+      "frequency": 208,
+      "monetary": 116771.16,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17768.0",
+      "recency": 7,
+      "frequency": 7,
+      "monetary": 3509.51,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "12704.0",
+      "recency": 6,
+      "frequency": 8,
+      "monetary": 2340.84,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17863.0",
+      "recency": 58,
+      "frequency": 12,
+      "monetary": 5745.2,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "12594.0",
+      "recency": 37,
+      "frequency": 15,
+      "monetary": 5090.11,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17870.0",
+      "recency": 1,
+      "frequency": 13,
+      "monetary": 3108.15,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17377.0",
+      "recency": 23,
+      "frequency": 78,
+      "monetary": 18319.41,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14309.0",
+      "recency": 7,
+      "frequency": 11,
+      "monetary": 3780.81,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14800.0",
+      "recency": 47,
+      "frequency": 17,
+      "monetary": 7774.32,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17290.0",
+      "recency": 3,
+      "frequency": 8,
+      "monetary": 1501.44,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13461.0",
+      "recency": 38,
+      "frequency": 6,
+      "monetary": 4160.0,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14987.0",
+      "recency": 15,
+      "frequency": 8,
+      "monetary": 1713.85,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14047.0",
+      "recency": 8,
+      "frequency": 14,
+      "monetary": 4255.03,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "12597.0",
+      "recency": 18,
+      "frequency": 4,
+      "monetary": 3811.22,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15838.0",
+      "recency": 10,
+      "frequency": 34,
+      "monetary": 74163.0,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "12599.0",
+      "recency": 28,
+      "frequency": 13,
+      "monetary": 2296.72,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14257.0",
+      "recency": 63,
+      "frequency": 9,
+      "monetary": 5954.45,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16633.0",
+      "recency": 16,
+      "frequency": 6,
+      "monetary": 2883.1,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16333.0",
+      "recency": 7,
+      "frequency": 22,
+      "monetary": 26626.8,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14221.0",
+      "recency": 41,
+      "frequency": 17,
+      "monetary": 6517.49,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14088.0",
+      "recency": 9,
+      "frequency": 16,
+      "monetary": 64036.8,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15858.0",
+      "recency": 15,
+      "frequency": 13,
+      "monetary": 3960.37,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15271.0",
+      "recency": 6,
+      "frequency": 24,
+      "monetary": 4709.54,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "12380.0",
+      "recency": 21,
+      "frequency": 11,
+      "monetary": 9676.3,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17228.0",
+      "recency": 15,
+      "frequency": 13,
+      "monetary": 3177.24,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17593.0",
+      "recency": 3,
+      "frequency": 11,
+      "monetary": 8095.8,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15632.0",
+      "recency": 15,
+      "frequency": 8,
+      "monetary": 3285.31,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14215.0",
+      "recency": 11,
+      "frequency": 9,
+      "monetary": 3416.33,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "12684.0",
+      "recency": 7,
+      "frequency": 7,
+      "monetary": 2283.63,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "12347.0",
+      "recency": 1,
+      "frequency": 8,
+      "monetary": 5633.32,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14426.0",
+      "recency": 23,
+      "frequency": 17,
+      "monetary": 11727.94,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16700.0",
+      "recency": 8,
+      "frequency": 25,
+      "monetary": 9167.71,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16688.0",
+      "recency": 0,
+      "frequency": 4,
+      "monetary": 1260.86,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13709.0",
+      "recency": 3,
+      "frequency": 18,
+      "monetary": 7591.75,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13971.0",
+      "recency": 18,
+      "frequency": 14,
+      "monetary": 4667.57,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15187.0",
+      "recency": 1,
+      "frequency": 16,
+      "monetary": 4777.18,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15529.0",
+      "recency": 22,
+      "frequency": 12,
+      "monetary": 5111.95,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13027.0",
+      "recency": 113,
+      "frequency": 19,
+      "monetary": 17335.2,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13719.0",
+      "recency": 14,
+      "frequency": 11,
+      "monetary": 2815.25,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15370.0",
+      "recency": 40,
+      "frequency": 8,
+      "monetary": 3739.01,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16719.0",
+      "recency": 14,
+      "frequency": 14,
+      "monetary": 3973.3,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16347.0",
+      "recency": 10,
+      "frequency": 11,
+      "monetary": 3509.41,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13854.0",
+      "recency": 8,
+      "frequency": 39,
+      "monetary": 12253.96,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14701.0",
+      "recency": 10,
+      "frequency": 15,
+      "monetary": 4562.09,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16255.0",
+      "recency": 16,
+      "frequency": 15,
+      "monetary": 4906.8,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16684.0",
+      "recency": 3,
+      "frequency": 55,
+      "monetary": 147142.77,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17519.0",
+      "recency": 16,
+      "frequency": 15,
+      "monetary": 5109.47,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14092.0",
+      "recency": 7,
+      "frequency": 24,
+      "monetary": 7229.45,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "18177.0",
+      "recency": 30,
+      "frequency": 9,
+      "monetary": 2216.87,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "12766.0",
+      "recency": 3,
+      "frequency": 9,
+      "monetary": 10068.28,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "12569.0",
+      "recency": 1,
+      "frequency": 32,
+      "monetary": 4124.69,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17203.0",
+      "recency": 35,
+      "frequency": 10,
+      "monetary": 5575.88,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14621.0",
+      "recency": 0,
+      "frequency": 9,
+      "monetary": 3000.57,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17754.0",
+      "recency": 0,
+      "frequency": 13,
+      "monetary": 4577.53,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "12714.0",
+      "recency": 8,
+      "frequency": 12,
+      "monetary": 14093.71,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13527.0",
+      "recency": 33,
+      "frequency": 12,
+      "monetary": 4683.74,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16000.0",
+      "recency": 2,
+      "frequency": 3,
+      "monetary": 12393.7,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14334.0",
+      "recency": 16,
+      "frequency": 12,
+      "monetary": 4318.48,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14096.0",
+      "recency": 3,
+      "frequency": 17,
+      "monetary": 65164.79,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15606.0",
+      "recency": 60,
+      "frequency": 17,
+      "monetary": 5230.99,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14285.0",
+      "recency": 20,
+      "frequency": 8,
+      "monetary": 3284.42,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17135.0",
+      "recency": 15,
+      "frequency": 10,
+      "monetary": 1954.16,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "12935.0",
+      "recency": 1,
+      "frequency": 15,
+      "monetary": 4243.86,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15860.0",
+      "recency": 40,
+      "frequency": 17,
+      "monetary": 2505.21,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15967.0",
+      "recency": 22,
+      "frequency": 12,
+      "monetary": 3041.6,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16005.0",
+      "recency": 11,
+      "frequency": 10,
+      "monetary": 2436.22,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13115.0",
+      "recency": 11,
+      "frequency": 10,
+      "monetary": 5494.7,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17183.0",
+      "recency": 7,
+      "frequency": 6,
+      "monetary": 3347.31,
+      "rfm_score": 14,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "16400.0",
+      "recency": 94,
+      "frequency": 9,
+      "monetary": 3159.44,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15050.0",
+      "recency": 24,
+      "frequency": 5,
+      "monetary": 4193.79,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "12830.0",
+      "recency": 37,
+      "frequency": 6,
+      "monetary": 6814.64,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17218.0",
+      "recency": 3,
+      "frequency": 18,
+      "monetary": 4192.68,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15270.0",
+      "recency": 15,
+      "frequency": 21,
+      "monetary": 8524.86,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "15687.0",
+      "recency": 8,
+      "frequency": 9,
+      "monetary": 2993.1,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14307.0",
+      "recency": 88,
+      "frequency": 10,
+      "monetary": 5071.03,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "17157.0",
+      "recency": 7,
+      "frequency": 19,
+      "monetary": 5151.9,
+      "rfm_score": 15,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "13802.0",
+      "recency": 138,
+      "frequency": 19,
+      "monetary": 26259.11,
+      "rfm_score": 13,
+      "segment": "Champions"
+    },
+    {
+      "customer_id": "14881.0",
+      "recency": 19,
+      "frequency": 1,
+      "monetary": 255.4,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16562.0",
+      "recency": 476,
+      "frequency": 1,
+      "monetary": 223.86,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14144.0",
+      "recency": 485,
+      "frequency": 1,
+      "monetary": 30.6,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14042.0",
+      "recency": 724,
+      "frequency": 1,
+      "monetary": 431.98,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15120.0",
+      "recency": 133,
+      "frequency": 1,
+      "monetary": 358.82,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14372.0",
+      "recency": 442,
+      "frequency": 2,
+      "monetary": 860.08,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13618.0",
+      "recency": 173,
+      "frequency": 1,
+      "monetary": 177.34,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "18186.0",
+      "recency": 722,
+      "frequency": 1,
+      "monetary": 329.58,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "17915.0",
+      "recency": 550,
+      "frequency": 1,
+      "monetary": 242.13,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15431.0",
+      "recency": 502,
+      "frequency": 1,
+      "monetary": 153.24,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "18113.0",
+      "recency": 368,
+      "frequency": 1,
+      "monetary": 152.64,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15161.0",
+      "recency": 387,
+      "frequency": 1,
+      "monetary": 119.92,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "12636.0",
+      "recency": 738,
+      "frequency": 1,
+      "monetary": 141.0,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16355.0",
+      "recency": 374,
+      "frequency": 1,
+      "monetary": 416.35,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14647.0",
+      "recency": 200,
+      "frequency": 2,
+      "monetary": 519.97,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15052.0",
+      "recency": 318,
+      "frequency": 1,
+      "monetary": 215.78,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "12900.0",
+      "recency": 421,
+      "frequency": 1,
+      "monetary": 340.33,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "12751.0",
+      "recency": 444,
+      "frequency": 1,
+      "monetary": 268.27,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14536.0",
+      "recency": 259,
+      "frequency": 1,
+      "monetary": 171.8,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "12632.0",
+      "recency": 520,
+      "frequency": 2,
+      "monetary": 804.88,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "17820.0",
+      "recency": 373,
+      "frequency": 1,
+      "monetary": 183.56,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15305.0",
+      "recency": 554,
+      "frequency": 1,
+      "monetary": 93.6,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15348.0",
+      "recency": 71,
+      "frequency": 1,
+      "monetary": 158.04,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14654.0",
+      "recency": 737,
+      "frequency": 1,
+      "monetary": 246.86,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13264.0",
+      "recency": 442,
+      "frequency": 1,
+      "monetary": 722.56,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15892.0",
+      "recency": 668,
+      "frequency": 1,
+      "monetary": 128.2,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "12618.0",
+      "recency": 21,
+      "frequency": 1,
+      "monetary": 177.31,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16424.0",
+      "recency": 190,
+      "frequency": 2,
+      "monetary": 443.06,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14900.0",
+      "recency": 521,
+      "frequency": 1,
+      "monetary": 13.92,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15560.0",
+      "recency": 397,
+      "frequency": 2,
+      "monetary": 153.52,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15119.0",
+      "recency": 245,
+      "frequency": 1,
+      "monetary": 266.4,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16251.0",
+      "recency": 511,
+      "frequency": 1,
+      "monetary": 128.31,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13731.0",
+      "recency": 218,
+      "frequency": 2,
+      "monetary": 610.59,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14580.0",
+      "recency": 517,
+      "frequency": 1,
+      "monetary": 14.85,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14951.0",
+      "recency": 78,
+      "frequency": 1,
+      "monetary": 311.69,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15139.0",
+      "recency": 239,
+      "frequency": 2,
+      "monetary": 178.96,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "17285.0",
+      "recency": 627,
+      "frequency": 2,
+      "monetary": 428.34,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "17056.0",
+      "recency": 737,
+      "frequency": 1,
+      "monetary": 128.6,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13274.0",
+      "recency": 408,
+      "frequency": 1,
+      "monetary": 360.85,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15943.0",
+      "recency": 649,
+      "frequency": 2,
+      "monetary": 271.29,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "12396.0",
+      "recency": 673,
+      "frequency": 1,
+      "monetary": 931.43,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14677.0",
+      "recency": 592,
+      "frequency": 1,
+      "monetary": 184.91,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "17565.0",
+      "recency": 586,
+      "frequency": 1,
+      "monetary": 131.83,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15775.0",
+      "recency": 244,
+      "frequency": 2,
+      "monetary": 150.5,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15442.0",
+      "recency": 248,
+      "frequency": 1,
+      "monetary": 594.0,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "17607.0",
+      "recency": 375,
+      "frequency": 1,
+      "monetary": 333.81,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13445.0",
+      "recency": 625,
+      "frequency": 1,
+      "monetary": 241.9,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "12761.0",
+      "recency": 457,
+      "frequency": 2,
+      "monetary": 782.95,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16937.0",
+      "recency": 498,
+      "frequency": 1,
+      "monetary": 202.1,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14999.0",
+      "recency": 592,
+      "frequency": 1,
+      "monetary": 129.48,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "17280.0",
+      "recency": 437,
+      "frequency": 1,
+      "monetary": 118.86,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16429.0",
+      "recency": 105,
+      "frequency": 1,
+      "monetary": 284.55,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "17036.0",
+      "recency": 382,
+      "frequency": 1,
+      "monetary": 176.9,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15566.0",
+      "recency": 392,
+      "frequency": 2,
+      "monetary": 227.87,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14288.0",
+      "recency": 212,
+      "frequency": 1,
+      "monetary": 426.6,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16587.0",
+      "recency": 231,
+      "frequency": 1,
+      "monetary": 225.15,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16346.0",
+      "recency": 384,
+      "frequency": 1,
+      "monetary": 224.51,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15001.0",
+      "recency": 393,
+      "frequency": 2,
+      "monetary": 230.86,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "12833.0",
+      "recency": 144,
+      "frequency": 1,
+      "monetary": 417.38,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15234.0",
+      "recency": 276,
+      "frequency": 1,
+      "monetary": 197.0,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16622.0",
+      "recency": 543,
+      "frequency": 1,
+      "monetary": 225.4,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16959.0",
+      "recency": 86,
+      "frequency": 1,
+      "monetary": 117.35,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14613.0",
+      "recency": 679,
+      "frequency": 1,
+      "monetary": 76.32,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "17598.0",
+      "recency": 380,
+      "frequency": 1,
+      "monetary": 409.98,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16939.0",
+      "recency": 488,
+      "frequency": 3,
+      "monetary": 449.0,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14724.0",
+      "recency": 589,
+      "frequency": 1,
+      "monetary": 345.25,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15209.0",
+      "recency": 729,
+      "frequency": 1,
+      "monetary": 178.98,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13235.0",
+      "recency": 211,
+      "frequency": 1,
+      "monetary": 1031.07,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "17427.0",
+      "recency": 71,
+      "frequency": 1,
+      "monetary": 100.8,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16035.0",
+      "recency": 559,
+      "frequency": 1,
+      "monetary": 217.73,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "12814.0",
+      "recency": 101,
+      "frequency": 1,
+      "monetary": 125.92,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15391.0",
+      "recency": 583,
+      "frequency": 1,
+      "monetary": 289.87,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14328.0",
+      "recency": 437,
+      "frequency": 1,
+      "monetary": 445.05,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14663.0",
+      "recency": 429,
+      "frequency": 2,
+      "monetary": 490.6,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15233.0",
+      "recency": 400,
+      "frequency": 1,
+      "monetary": 59.4,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14340.0",
+      "recency": 218,
+      "frequency": 1,
+      "monetary": 134.7,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13226.0",
+      "recency": 272,
+      "frequency": 2,
+      "monetary": 312.46,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "17318.0",
+      "recency": 724,
+      "frequency": 1,
+      "monetary": 164.28,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "18132.0",
+      "recency": 503,
+      "frequency": 1,
+      "monetary": 226.9,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15300.0",
+      "recency": 63,
+      "frequency": 1,
+      "monetary": 496.44,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13645.0",
+      "recency": 119,
+      "frequency": 1,
+      "monetary": 252.1,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15302.0",
+      "recency": 729,
+      "frequency": 1,
+      "monetary": 308.0,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15165.0",
+      "recency": 372,
+      "frequency": 1,
+      "monetary": 975.5,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14792.0",
+      "recency": 63,
+      "frequency": 1,
+      "monetary": 6.2,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15735.0",
+      "recency": 420,
+      "frequency": 1,
+      "monetary": 327.68,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14319.0",
+      "recency": 423,
+      "frequency": 1,
+      "monetary": 494.85,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15278.0",
+      "recency": 561,
+      "frequency": 4,
+      "monetary": 496.16,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15536.0",
+      "recency": 408,
+      "frequency": 1,
+      "monetary": 259.09,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16236.0",
+      "recency": 77,
+      "frequency": 1,
+      "monetary": 432.2,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13164.0",
+      "recency": 568,
+      "frequency": 2,
+      "monetary": 372.2,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15308.0",
+      "recency": 273,
+      "frequency": 1,
+      "monetary": 310.47,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "17195.0",
+      "recency": 654,
+      "frequency": 1,
+      "monetary": 562.98,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14827.0",
+      "recency": 664,
+      "frequency": 1,
+      "monetary": 0.0,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13390.0",
+      "recency": 74,
+      "frequency": 1,
+      "monetary": 544.08,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15409.0",
+      "recency": 720,
+      "frequency": 1,
+      "monetary": 131.25,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "18207.0",
+      "recency": 498,
+      "frequency": 1,
+      "monetary": 544.47,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "18206.0",
+      "recency": 552,
+      "frequency": 1,
+      "monetary": 314.66,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13785.0",
+      "recency": 428,
+      "frequency": 4,
+      "monetary": 542.49,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14519.0",
+      "recency": 683,
+      "frequency": 2,
+      "monetary": 206.09,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "17701.0",
+      "recency": 252,
+      "frequency": 1,
+      "monetary": 417.95,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14458.0",
+      "recency": 380,
+      "frequency": 1,
+      "monetary": 237.42,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16162.0",
+      "recency": 251,
+      "frequency": 1,
+      "monetary": 37.4,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "18169.0",
+      "recency": 60,
+      "frequency": 1,
+      "monetary": 202.65,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "17276.0",
+      "recency": 401,
+      "frequency": 1,
+      "monetary": 508.39,
+      "rfm_score": 6,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14845.0",
+      "recency": 599,
+      "frequency": 1,
+      "monetary": 150.0,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15744.0",
+      "recency": 77,
+      "frequency": 1,
+      "monetary": 34.8,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14518.0",
+      "recency": 63,
+      "frequency": 1,
+      "monetary": 174.37,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "12810.0",
+      "recency": 534,
+      "frequency": 2,
+      "monetary": 534.99,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14008.0",
+      "recency": 431,
+      "frequency": 1,
+      "monetary": 509.04,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13879.0",
+      "recency": 645,
+      "frequency": 1,
+      "monetary": 395.5,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16517.0",
+      "recency": 276,
+      "frequency": 1,
+      "monetary": 162.7,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15273.0",
+      "recency": 599,
+      "frequency": 1,
+      "monetary": 228.96,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13789.0",
+      "recency": 387,
+      "frequency": 1,
+      "monetary": 239.46,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15559.0",
+      "recency": 567,
+      "frequency": 1,
+      "monetary": 1109.4,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16055.0",
+      "recency": 220,
+      "frequency": 1,
+      "monetary": 134.8,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13053.0",
+      "recency": 621,
+      "frequency": 1,
+      "monetary": 127.65,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16106.0",
+      "recency": 65,
+      "frequency": 1,
+      "monetary": 108.38,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13088.0",
+      "recency": 416,
+      "frequency": 1,
+      "monetary": 236.11,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "12846.0",
+      "recency": 681,
+      "frequency": 1,
+      "monetary": 15.58,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "15461.0",
+      "recency": 460,
+      "frequency": 2,
+      "monetary": 429.7,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "14531.0",
+      "recency": 479,
+      "frequency": 1,
+      "monetary": 376.34,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13913.0",
+      "recency": 506,
+      "frequency": 1,
+      "monetary": 42.22,
+      "rfm_score": 3,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "17743.0",
+      "recency": 447,
+      "frequency": 1,
+      "monetary": 229.2,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "13284.0",
+      "recency": 330,
+      "frequency": 1,
+      "monetary": 201.19,
+      "rfm_score": 4,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "16113.0",
+      "recency": 182,
+      "frequency": 1,
+      "monetary": 161.38,
+      "rfm_score": 5,
+      "segment": "Lost"
+    },
+    {
+      "customer_id": "17582.0",
+      "recency": 235,
+      "frequency": 5,
+      "monetary": 1450.7,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "13517.0",
+      "recency": 59,
+      "frequency": 3,
+      "monetary": 2128.42,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17080.0",
+      "recency": 21,
+      "frequency": 7,
+      "monetary": 957.53,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14400.0",
+      "recency": 148,
+      "frequency": 3,
+      "monetary": 1732.47,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "13814.0",
+      "recency": 91,
+      "frequency": 3,
+      "monetary": 2257.32,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17002.0",
+      "recency": 85,
+      "frequency": 7,
+      "monetary": 2571.55,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16806.0",
+      "recency": 102,
+      "frequency": 4,
+      "monetary": 801.49,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15795.0",
+      "recency": 149,
+      "frequency": 8,
+      "monetary": 1979.87,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "13212.0",
+      "recency": 19,
+      "frequency": 3,
+      "monetary": 788.08,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "13059.0",
+      "recency": 249,
+      "frequency": 10,
+      "monetary": 2303.17,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15872.0",
+      "recency": 14,
+      "frequency": 4,
+      "monetary": 795.68,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17830.0",
+      "recency": 1,
+      "frequency": 3,
+      "monetary": 398.7,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "13558.0",
+      "recency": 5,
+      "frequency": 4,
+      "monetary": 605.06,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15237.0",
+      "recency": 1,
+      "frequency": 4,
+      "monetary": 1412.32,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15777.0",
+      "recency": 240,
+      "frequency": 7,
+      "monetary": 1762.61,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "13544.0",
+      "recency": 39,
+      "frequency": 6,
+      "monetary": 829.0,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12393.0",
+      "recency": 71,
+      "frequency": 6,
+      "monetary": 2399.45,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15678.0",
+      "recency": 52,
+      "frequency": 3,
+      "monetary": 1893.89,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12379.0",
+      "recency": 81,
+      "frequency": 4,
+      "monetary": 1620.22,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14687.0",
+      "recency": 106,
+      "frequency": 3,
+      "monetary": 1402.06,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15882.0",
+      "recency": 198,
+      "frequency": 8,
+      "monetary": 1495.98,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14937.0",
+      "recency": 56,
+      "frequency": 3,
+      "monetary": 1621.88,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17926.0",
+      "recency": 132,
+      "frequency": 5,
+      "monetary": 1035.49,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16812.0",
+      "recency": 360,
+      "frequency": 4,
+      "monetary": 2392.0,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12462.0",
+      "recency": 18,
+      "frequency": 2,
+      "monetary": 1189.59,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16079.0",
+      "recency": 16,
+      "frequency": 3,
+      "monetary": 1352.0,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "13314.0",
+      "recency": 1,
+      "frequency": 3,
+      "monetary": 775.94,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16619.0",
+      "recency": 263,
+      "frequency": 4,
+      "monetary": 1938.33,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "13569.0",
+      "recency": 16,
+      "frequency": 4,
+      "monetary": 893.78,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15607.0",
+      "recency": 336,
+      "frequency": 9,
+      "monetary": 1708.97,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15865.0",
+      "recency": 40,
+      "frequency": 5,
+      "monetary": 2248.92,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16374.0",
+      "recency": 65,
+      "frequency": 5,
+      "monetary": 1771.45,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15590.0",
+      "recency": 381,
+      "frequency": 5,
+      "monetary": 1496.6,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "18228.0",
+      "recency": 56,
+      "frequency": 2,
+      "monetary": 779.9,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16727.0",
+      "recency": 363,
+      "frequency": 4,
+      "monetary": 1437.42,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17205.0",
+      "recency": 53,
+      "frequency": 3,
+      "monetary": 999.35,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "18276.0",
+      "recency": 43,
+      "frequency": 6,
+      "monetary": 1656.52,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16188.0",
+      "recency": 44,
+      "frequency": 5,
+      "monetary": 1087.66,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "13202.0",
+      "recency": 393,
+      "frequency": 7,
+      "monetary": 1580.3,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16014.0",
+      "recency": 37,
+      "frequency": 5,
+      "monetary": 1130.27,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16551.0",
+      "recency": 95,
+      "frequency": 7,
+      "monetary": 2237.12,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "13711.0",
+      "recency": 218,
+      "frequency": 9,
+      "monetary": 1792.26,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16023.0",
+      "recency": 45,
+      "frequency": 3,
+      "monetary": 719.81,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17941.0",
+      "recency": 130,
+      "frequency": 4,
+      "monetary": 1433.28,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15016.0",
+      "recency": 172,
+      "frequency": 5,
+      "monetary": 630.3,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14548.0",
+      "recency": 150,
+      "frequency": 9,
+      "monetary": 2627.49,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16414.0",
+      "recency": 21,
+      "frequency": 5,
+      "monetary": 559.71,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16233.0",
+      "recency": 70,
+      "frequency": 9,
+      "monetary": 1965.71,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12438.0",
+      "recency": 13,
+      "frequency": 2,
+      "monetary": 2906.85,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17505.0",
+      "recency": 161,
+      "frequency": 5,
+      "monetary": 2435.48,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17190.0",
+      "recency": 58,
+      "frequency": 7,
+      "monetary": 1743.04,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14161.0",
+      "recency": 215,
+      "frequency": 7,
+      "monetary": 3318.88,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16754.0",
+      "recency": 371,
+      "frequency": 29,
+      "monetary": 67502.47,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15267.0",
+      "recency": 21,
+      "frequency": 5,
+      "monetary": 1717.36,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12716.0",
+      "recency": 3,
+      "frequency": 2,
+      "monetary": 1053.49,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12424.0",
+      "recency": 162,
+      "frequency": 4,
+      "monetary": 3340.03,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16147.0",
+      "recency": 133,
+      "frequency": 5,
+      "monetary": 2398.91,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "13140.0",
+      "recency": 107,
+      "frequency": 5,
+      "monetary": 1215.68,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12418.0",
+      "recency": 112,
+      "frequency": 4,
+      "monetary": 2021.2,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15608.0",
+      "recency": 27,
+      "frequency": 5,
+      "monetary": 1785.98,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15637.0",
+      "recency": 52,
+      "frequency": 5,
+      "monetary": 797.59,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16336.0",
+      "recency": 420,
+      "frequency": 4,
+      "monetary": 3517.69,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12857.0",
+      "recency": 210,
+      "frequency": 6,
+      "monetary": 3688.0,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17969.0",
+      "recency": 165,
+      "frequency": 20,
+      "monetary": 2369.94,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15757.0",
+      "recency": 65,
+      "frequency": 6,
+      "monetary": 2940.36,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16628.0",
+      "recency": 29,
+      "frequency": 7,
+      "monetary": 2318.1,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15136.0",
+      "recency": 2,
+      "frequency": 4,
+      "monetary": 1286.7,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17250.0",
+      "recency": 3,
+      "frequency": 2,
+      "monetary": 384.52,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12997.0",
+      "recency": 21,
+      "frequency": 8,
+      "monetary": 2110.91,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15068.0",
+      "recency": 45,
+      "frequency": 4,
+      "monetary": 1176.85,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "13206.0",
+      "recency": 399,
+      "frequency": 13,
+      "monetary": 8377.32,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17382.0",
+      "recency": 64,
+      "frequency": 8,
+      "monetary": 902.28,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12391.0",
+      "recency": 21,
+      "frequency": 6,
+      "monetary": 2773.42,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15407.0",
+      "recency": 33,
+      "frequency": 4,
+      "monetary": 1056.44,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16027.0",
+      "recency": 91,
+      "frequency": 15,
+      "monetary": 2048.36,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14152.0",
+      "recency": 74,
+      "frequency": 7,
+      "monetary": 1997.34,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17353.0",
+      "recency": 128,
+      "frequency": 4,
+      "monetary": 3242.0,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14134.0",
+      "recency": 382,
+      "frequency": 15,
+      "monetary": 11123.35,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12673.0",
+      "recency": 4,
+      "frequency": 3,
+      "monetary": 1230.02,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16157.0",
+      "recency": 15,
+      "frequency": 3,
+      "monetary": 656.69,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14446.0",
+      "recency": 0,
+      "frequency": 5,
+      "monetary": 1241.31,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12536.0",
+      "recency": 42,
+      "frequency": 3,
+      "monetary": 12601.83,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12378.0",
+      "recency": 129,
+      "frequency": 2,
+      "monetary": 5416.32,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14037.0",
+      "recency": 175,
+      "frequency": 6,
+      "monetary": 836.95,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "13416.0",
+      "recency": 43,
+      "frequency": 3,
+      "monetary": 940.8,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17550.0",
+      "recency": 196,
+      "frequency": 9,
+      "monetary": 2547.64,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "13958.0",
+      "recency": 379,
+      "frequency": 8,
+      "monetary": 4709.23,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "18106.0",
+      "recency": 329,
+      "frequency": 6,
+      "monetary": 1461.46,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14629.0",
+      "recency": 3,
+      "frequency": 2,
+      "monetary": 959.01,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16149.0",
+      "recency": 4,
+      "frequency": 3,
+      "monetary": 422.22,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15579.0",
+      "recency": 68,
+      "frequency": 5,
+      "monetary": 1302.5,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14973.0",
+      "recency": 106,
+      "frequency": 3,
+      "monetary": 1314.45,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16903.0",
+      "recency": 28,
+      "frequency": 3,
+      "monetary": 1062.28,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12758.0",
+      "recency": 116,
+      "frequency": 7,
+      "monetary": 9903.24,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16906.0",
+      "recency": 81,
+      "frequency": 7,
+      "monetary": 1448.8,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12985.0",
+      "recency": 0,
+      "frequency": 2,
+      "monetary": 1239.38,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14256.0",
+      "recency": 259,
+      "frequency": 5,
+      "monetary": 2473.99,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14584.0",
+      "recency": 168,
+      "frequency": 8,
+      "monetary": 1747.91,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15985.0",
+      "recency": 122,
+      "frequency": 7,
+      "monetary": 2715.28,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17850.0",
+      "recency": 371,
+      "frequency": 155,
+      "monetary": 56600.08,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14818.0",
+      "recency": 73,
+      "frequency": 6,
+      "monetary": 1170.41,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16872.0",
+      "recency": 76,
+      "frequency": 6,
+      "monetary": 1213.13,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14250.0",
+      "recency": 6,
+      "frequency": 3,
+      "monetary": 1904.05,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17152.0",
+      "recency": 194,
+      "frequency": 4,
+      "monetary": 2016.5,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17594.0",
+      "recency": 84,
+      "frequency": 4,
+      "monetary": 2497.88,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14480.0",
+      "recency": 10,
+      "frequency": 4,
+      "monetary": 1299.52,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17731.0",
+      "recency": 78,
+      "frequency": 6,
+      "monetary": 1708.99,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15181.0",
+      "recency": 65,
+      "frequency": 5,
+      "monetary": 1200.2,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14289.0",
+      "recency": 8,
+      "frequency": 6,
+      "monetary": 911.26,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15013.0",
+      "recency": 487,
+      "frequency": 10,
+      "monetary": 1641.3,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "13928.0",
+      "recency": 10,
+      "frequency": 4,
+      "monetary": 464.57,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12435.0",
+      "recency": 79,
+      "frequency": 6,
+      "monetary": 13925.93,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15379.0",
+      "recency": 168,
+      "frequency": 8,
+      "monetary": 4877.84,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "13159.0",
+      "recency": 8,
+      "frequency": 4,
+      "monetary": 1437.85,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16261.0",
+      "recency": 16,
+      "frequency": 6,
+      "monetary": 1059.45,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "12560.0",
+      "recency": 4,
+      "frequency": 3,
+      "monetary": 2134.01,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14111.0",
+      "recency": 13,
+      "frequency": 4,
+      "monetary": 692.85,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14006.0",
+      "recency": 115,
+      "frequency": 7,
+      "monetary": 2196.67,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "15900.0",
+      "recency": 23,
+      "frequency": 4,
+      "monetary": 900.4,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16637.0",
+      "recency": 31,
+      "frequency": 4,
+      "monetary": 1154.47,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "14025.0",
+      "recency": 464,
+      "frequency": 8,
+      "monetary": 4057.9,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "16020.0",
+      "recency": 16,
+      "frequency": 3,
+      "monetary": 851.01,
+      "rfm_score": 11,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17553.0",
+      "recency": 129,
+      "frequency": 4,
+      "monetary": 3757.6,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17308.0",
+      "recency": 392,
+      "frequency": 2,
+      "monetary": 4511.76,
+      "rfm_score": 10,
+      "segment": "Loyal"
+    },
+    {
+      "customer_id": "17828.0",
+      "recency": 22,
+      "frequency": 4,
+      "monetary": 1820.09,
+      "rfm_score": 12,
+      "segment": "Loyal"
+    }
+  ]
+}
