@@ -10,19 +10,19 @@ export default function CountriesChart({ countries }) {
       <h2 className="section-title">Revenue by Country</h2>
       <ResponsiveContainer width="100%" height={300}>
         <BarChart data={data} margin={{ bottom: 40 }}>
-          <CartesianGrid strokeDasharray="3 3" stroke="#1f2937" vertical={false} />
-          <XAxis dataKey="country" tick={{ fill: '#6b7280', fontSize: 10 }} axisLine={false} tickLine={false}
+          <CartesianGrid strokeDasharray="3 3" stroke="#27272a" vertical={false} />
+          <XAxis dataKey="country" tick={{ fill: '#71717a', fontSize: 10 }} axisLine={false} tickLine={false}
             angle={-40} textAnchor="end" interval={0}
             tickFormatter={v => v.replace('United Kingdom', 'UK').replace('United States', 'USA')} />
-          <YAxis tick={{ fill: '#6b7280', fontSize: 10 }} axisLine={false} tickLine={false} tickFormatter={fmt} />
+          <YAxis tick={{ fill: '#71717a', fontSize: 10 }} axisLine={false} tickLine={false} tickFormatter={fmt} />
           <Tooltip
-            contentStyle={{ background: '#111827', border: '1px solid #374151', borderRadius: 8 }}
+            contentStyle={{ background: '#18181b', border: '1px solid #3f3f46', borderRadius: 8 }}
             formatter={(v, n, p) => [fmt(v), 'Revenue']}
-            labelStyle={{ color: '#f9fafb', fontWeight: 600 }}
+            labelStyle={{ color: '#fafafa', fontWeight: 600 }}
           />
           <Bar dataKey="revenue" radius={[4, 4, 0, 0]}>
             {data.map((d, i) => (
-              <Cell key={i} fill={d.country === 'United Kingdom' ? '#3b82f6' : '#1d4ed8'} fillOpacity={i === 0 ? 1 : 0.7} />
+              <Cell key={i} fill={d.country === 'United Kingdom' ? '#10b981' : '#059669'} fillOpacity={i === 0 ? 1 : 0.7} />
             ))}
           </Bar>
         </BarChart>

@@ -15,13 +15,13 @@ export default function TopProducts({ products }) {
       <h2 className="section-title">Top 10 Products by Revenue</h2>
       <ResponsiveContainer width="100%" height={300}>
         <BarChart data={data} layout="vertical" margin={{ left: 160, right: 40 }}>
-          <CartesianGrid strokeDasharray="3 3" stroke="#1f2937" horizontal={false} />
-          <XAxis type="number" tickFormatter={fmt} tick={{ fill: '#6b7280', fontSize: 10 }} axisLine={false} tickLine={false} />
-          <YAxis type="category" dataKey="name" tick={{ fill: '#d1d5db', fontSize: 10 }} axisLine={false} tickLine={false} width={155} />
+          <CartesianGrid strokeDasharray="3 3" stroke="#27272a" horizontal={false} />
+          <XAxis type="number" tickFormatter={fmt} tick={{ fill: '#71717a', fontSize: 10 }} axisLine={false} tickLine={false} />
+          <YAxis type="category" dataKey="name" tick={{ fill: '#d4d4d8', fontSize: 10 }} axisLine={false} tickLine={false} width={155} />
           <Tooltip
-            contentStyle={{ background: '#111827', border: '1px solid #374151', borderRadius: 8 }}
+            contentStyle={{ background: '#18181b', border: '1px solid #3f3f46', borderRadius: 8 }}
             formatter={(v, n) => [n === 'revenue' ? fmt(v) : v.toLocaleString(), n === 'revenue' ? 'Revenue' : 'Units']}
-            labelStyle={{ color: '#f9fafb', fontWeight: 600 }}
+            labelStyle={{ color: '#fafafa', fontWeight: 600 }}
           />
           <Bar dataKey="revenue" radius={[0, 4, 4, 0]}>
             {data.map((_, i) => <Cell key={i} fill={COLORS[i % COLORS.length]} />)}

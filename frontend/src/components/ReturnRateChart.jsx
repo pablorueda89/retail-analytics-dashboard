@@ -10,19 +10,19 @@ export default function ReturnRateChart({ monthly }) {
         <h2 className="section-title mb-0">Return Rate (%) by Month</h2>
         <span className="text-xs text-amber-400 font-semibold">Avg {avg}%</span>
       </div>
-      <p className="text-xs text-gray-600 mb-4">Invoices starting with "C" = cancellations/returns</p>
+      <p className="text-xs text-zinc-600 mb-4">Invoices starting with "C" = cancellations/returns</p>
       <ResponsiveContainer width="100%" height={200}>
         <LineChart data={data} margin={{ right: 10 }}>
-          <CartesianGrid strokeDasharray="3 3" stroke="#1f2937" />
-          <XAxis dataKey="month" tick={{ fill: '#6b7280', fontSize: 10 }} axisLine={false} tickLine={false}
+          <CartesianGrid strokeDasharray="3 3" stroke="#27272a" />
+          <XAxis dataKey="month" tick={{ fill: '#71717a', fontSize: 10 }} axisLine={false} tickLine={false}
             tickFormatter={v => v.slice(2)} interval={2} />
-          <YAxis tick={{ fill: '#6b7280', fontSize: 10 }} axisLine={false} tickLine={false}
+          <YAxis tick={{ fill: '#71717a', fontSize: 10 }} axisLine={false} tickLine={false}
             tickFormatter={v => `${v}%`} />
           <ReferenceLine y={parseFloat(avg)} stroke="#f59e0b" strokeDasharray="4 4" strokeWidth={1.5} />
           <Tooltip
-            contentStyle={{ background: '#111827', border: '1px solid #374151', borderRadius: 8 }}
+            contentStyle={{ background: '#18181b', border: '1px solid #3f3f46', borderRadius: 8 }}
             formatter={v => [`${v?.toFixed(1)}%`, 'Return Rate']}
-            labelStyle={{ color: '#f9fafb', fontWeight: 600 }}
+            labelStyle={{ color: '#fafafa', fontWeight: 600 }}
           />
           <Line type="monotone" dataKey="rate" stroke="#f59e0b" strokeWidth={2} dot={false} connectNulls />
         </LineChart>

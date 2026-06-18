@@ -3,10 +3,26 @@
 @tailwind utilities;
 
 @layer base {
-  body { @apply bg-gray-950 text-gray-100 antialiased; }
+  body {
+    @apply bg-zinc-950 text-zinc-100 antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
 }
+
 @layer components {
-  .card { @apply bg-gray-900 rounded-xl border border-gray-800 p-5; }
-  .badge { @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium; }
-  .section-title { @apply text-xs font-semibold uppercase tracking-widest text-gray-500 mb-4; }
+  .card {
+    @apply bg-zinc-900 rounded-lg border-l-2 border-l-emerald-500 border border-zinc-800 p-5;
+  }
+  .card-flat {
+    @apply bg-zinc-900 rounded-lg border border-zinc-800 p-5;
+  }
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded text-xs font-medium;
+  }
+  .section-title {
+    @apply text-xs font-bold uppercase tracking-widest text-zinc-500 mb-4;
+  }
+  .kpi-value {
+    @apply text-3xl font-black tracking-tight;
+  }
 }
